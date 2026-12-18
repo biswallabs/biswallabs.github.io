@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<script>document.documentElement.classList.add("js")</script>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,7 +28,11 @@ a:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radiu
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.float{animation:bob 6s ease-in-out infinite}.float.slow{animation-duration:7.5s;animation-delay:-2s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -67,8 +72,8 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
     <div class="cta"><a class="btn main" href="#apps">See our apps</a><a class="btn ghost" href="#contact">Contact us</a></div>
   </div>
   <div class="phones" aria-label="SeaGuard Firewall screens">
-    <div class="phone back"><img src="img/apps.webp" alt="SeaGuard Firewall: the Apps screen, where each app's Wi-Fi and data can be allowed or blocked"></div>
-    <div class="phone"><img src="img/home.webp" alt="SeaGuard Firewall: the Home screen with protection on, quick controls and speed control"></div>
+    <div class="phone back"><img class="float slow" src="img/apps.webp" alt="SeaGuard Firewall: the Apps screen, where each app's Wi-Fi and data can be allowed or blocked"></div>
+    <div class="phone"><img class="float" src="img/home.webp" alt="SeaGuard Firewall: the Home screen with protection on, quick controls and speed control"></div>
   </div>
 </section>
 
@@ -90,12 +95,12 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 </style>
 <section id="apps" class="band">
   <div class="wrap">
-    <h2>Our apps</h2>
+    <h2 class="rv">Our apps</h2>
     <div class="cards">
-      <article class="app">
+      <article class="app rv">
         <div class="head">
           <svg width="56" height="56" viewBox="18 18 72 72" aria-hidden="true"><defs><clipPath id="sa"><path d="M54 25 L76 33 V52 C76 67 66.5 77 54 83 C41.5 77 32 67 32 52 V33 Z"/></clipPath></defs><g clip-path="url(#sa)"><path d="M20 20 H54 V100 H20 Z" fill="#0B2A5B"/><path d="M54 20 H88 V100 H54 Z" fill="#08214A"/><path d="M5 60 Q20 55 35 60 T65 60 T95 60 T125 60 V100 H5 Z" fill="#FDBA74"/><path d="M5 68 Q20 63 35 68 T65 68 T95 68 T125 68 V100 H5 Z" fill="#EA580C"/></g><path d="M54 25 L76 33 V52 C76 67 66.5 77 54 83 C41.5 77 32 67 32 52 V33 Z" fill="none" stroke="#FB923C" stroke-width="2.2"/><path d="M54 35 a6.2 6.2 0 0 1 3.4 11.4 L59.2 55.5 H48.8 L50.6 46.4 A6.2 6.2 0 0 1 54 35 Z" fill="#FFF"/></svg>
-          <div><h3>SeaGuard Firewall</h3><p class="soon">Coming soon on Google Play</p></div>
+          <div><h3><a href="seaguard/" style="color:inherit;text-decoration:none">SeaGuard Firewall</a></h3><p class="soon">Coming soon on Google Play</p></div>
         </div>
         <p>A per-app firewall made for seafarers and travellers. Choose which apps may use Wi-Fi or mobile data, slow down data-hungry apps, and save expensive ship Wi-Fi and roaming data.</p>
         <ul class="tags">
@@ -103,9 +108,9 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
           <li style="background:rgba(249,115,22,.15);color:#FDBA74">Speed control</li>
           <li style="background:rgba(96,165,250,.15);color:#93C5FD">No account, no tracking</li>
         </ul>
-        <div class="links"><a href="https://sites.google.com/view/seaguardfirewall">Privacy policy</a><a href="#contact">Support</a></div>
+        <div class="links"><a href="seaguard/">Learn more →</a><a href="https://sites.google.com/view/seaguardfirewall">Privacy policy</a><a href="#contact">Support</a></div>
       </article>
-      <article class="more">
+      <article class="more rv">
         <h3>More apps on the way</h3>
         <p>Each one small, private and useful offline. Follow along through the contact address below.</p>
       </article>
@@ -120,8 +125,8 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 .about p{margin:0 0 14px}
 </style>
 <section id="about" class="wrap about">
-  <h2>About Biswal Labs</h2>
-  <div>
+  <h2 class="rv">About Biswal Labs</h2>
+  <div class="rv">
     <p>Biswal Labs is an independent app studio run by Rajat Kumar Biswal from Balasore, Odisha, India. It started with one real problem: at sea, ship Wi-Fi is slow and costly, and phones waste it in the background.</p>
     <p>Our rule for every app: your data stays on your phone. No sign-in, no ads, no analytics.</p>
   </div>
@@ -135,7 +140,7 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 </style>
 <section id="privacy" class="priv">
   <div class="wrap">
-    <div><h2>Privacy first</h2><p>Read exactly what each app stores and why.</p></div>
+    <div class="rv"><h2>Privacy first</h2><p>Read exactly what each app stores and why.</p></div>
     <a class="btn" href="https://sites.google.com/view/seaguardfirewall">SeaGuard privacy policy</a>
   </div>
 </section>
@@ -147,7 +152,7 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 .contact .mail{font-size:22px;font-weight:700;word-break:break-word}
 </style>
 <section id="contact" class="wrap contact">
-  <h2>Contact</h2>
+  <h2 class="rv">Contact</h2>
   <p>Questions, support or feedback: we read every message.</p>
   <a class="mail" href="mailto:biswallabs@gmail.com">biswallabs@gmail.com</a>
 </section>
@@ -162,7 +167,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 </footer>
 
 <script>
-{ const y = document.getElementById('yr'); if (y) y.textContent = String(new Date().getFullYear()); }
+{ const y = document.getElementById('yr'); if (y) y.textContent = String(new Date().getFullYear());
+  const els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) els.forEach(e => e.classList.add('in'));
+  else { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    els.forEach(e => io.observe(e)); } }
 </script>
 </body>
 </html>
