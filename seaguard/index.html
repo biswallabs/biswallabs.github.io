@@ -17,8 +17,9 @@
 <meta property="og:image" content="https://biswallabs.github.io/img/og-image.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0A1230">
-<link rel="icon" type="image/png" href="../img/favicon.png">
-<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -35,13 +36,19 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 .js .rv.in{opacity:1;transform:none}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .float{animation:bob 6s ease-in-out infinite}.float.slow{animation-duration:7.5s;animation-delay:-2s}
+/* Biswal Labs logo: a soft gold light crosses it once when the page opens, and again on hover (same as in the app). */
+.logo{position:relative;display:block}
+.logo::after{content:"";position:absolute;inset:0;pointer-events:none;-webkit-mask:url(/img/logo.svg) center/100% 100% no-repeat;mask:url(/img/logo.svg) center/100% 100% no-repeat;background:linear-gradient(110deg,transparent 40%,#FFD682 50%,transparent 60%) no-repeat;background-size:300% 100%;background-position:100% 0;animation:shine 1.6s ease-in-out .5s 1 both}
+.logo:hover::after{animation-name:shine2;animation-delay:0s}
+@keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
+@keyframes shine2{from{background-position:100% 0}to{background-position:0 0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <style>
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:20px}
-.top img{height:38px;width:auto;display:block}
+.top img{height:36px;width:auto;display:block}
 .top nav{display:flex;gap:6px 24px;flex-wrap:wrap}.top nav a{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px;padding:10px 0}.top nav a:hover{color:var(--white)}
 .phone{border-radius:28px;border:7px solid #1E293B;overflow:hidden;background:#0B1020}.phone img{width:100%;height:auto;display:block}
 .hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-block:32px 80px}
@@ -55,7 +62,7 @@ h1,h2,h3{color:var(--white);margin:0;line-height:1.1;font-weight:800}
 .trio .phone{flex:1;max-width:200px}.trio .mid{transform:scale(1.12);z-index:1;box-shadow:0 30px 60px #0009}
 </style>
 <header class="wrap top">
-  <a href="../" aria-label="Biswal Labs, home"><img src="../img/logo-dark.png" alt="Biswal Labs" width="163" height="38"></a>
+  <a class="logo" href="../" aria-label="Biswal Labs, home"><img src="/img/logo.svg" alt="Biswal Labs" width="198" height="36"></a>
   <nav aria-label="Main"><a href="../#apps">Apps</a><a href="#features">Features</a><a href="#faq">Questions</a><a href="../#contact">Contact</a></nav>
 </header>
 <main>
