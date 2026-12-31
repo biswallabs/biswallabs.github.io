@@ -24,3 +24,8 @@ sed -i "s#/site.css?v=[^\"]*#/site.css?v=$(sha1sum site.css | cut -c1-8)#" index
 - `support@seaguardfirewall.com` is a mailbox at Hostinger; its mail is also forwarded to the owner's Gmail. It stops when the domain or the email plan ends.
 - `biswallabs.github.io` and `www.seaguardfirewall.com` lead to `seaguardfirewall.com`.
 - `google8e184fadfc68645f.html` is Google's proof for Search Console: never delete or change it.
+
+## The privacy policy
+
+- `privacy/index.html` holds the official policy of SeaGuard Firewall: the app and Google Play link to `https://seaguardfirewall.com/privacy/`. Never move or remove this page.
+- The text between the two `policy` comments is written by the app repo: `python3 tools/privacy_site.py ../biswallabs.github.io ../seaguard-privacy`. Change the policy in the app first, then run it; do not edit it here.
