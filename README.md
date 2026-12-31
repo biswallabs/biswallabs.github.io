@@ -1,6 +1,6 @@
 # SeaGuard Firewall website
 
-The public website of SeaGuard Firewall, a product of Biswal Labs: https://biswallabs.github.io
+The public website of SeaGuard Firewall, a product of Biswal Labs: https://seaguardfirewall.com
 
 - Main name (owner, Dec 31, 2026): SeaGuard Firewall. "A product of Biswal Labs" stands at the end of every page.
 - The home page is the SeaGuard page. `/seaguard/` only leads there (old links).
@@ -14,3 +14,11 @@ After every change to `site.css`, run this before committing, so the pages ask f
 ```sh
 sed -i "s#/site.css?v=[^\"]*#/site.css?v=$(sha1sum site.css | cut -c1-8)#" index.html */index.html 404.html
 ```
+
+## The address
+
+- `seaguardfirewall.com`, bought at Hostinger on Dec 31, 2026 (one year; renew it before Dec 31, 2027).
+- The file `CNAME` tells GitHub Pages the address: never delete it.
+- DNS at Hostinger: four `A` records for `@` (185.199.108.153 to 185.199.111.153), `CNAME` `www` to `biswallabs.github.io`,
+  the `TXT` record `_github-pages-challenge-biswallabs` (GitHub's proof of ownership) and Hostinger's `MX` records (email).
+- `biswallabs.github.io` and `www.seaguardfirewall.com` lead to `seaguardfirewall.com`.
