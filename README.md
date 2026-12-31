@@ -22,3 +22,4 @@ sed -i "s#/site.css?v=[^\"]*#/site.css?v=$(sha1sum site.css | cut -c1-8)#" index
 - DNS at Hostinger: four `A` records for `@` (185.199.108.153 to 185.199.111.153), `CNAME` `www` to `biswallabs.github.io`,
   the `TXT` record `_github-pages-challenge-biswallabs` (GitHub's proof of ownership) and Hostinger's `MX` records (email).
 - `biswallabs.github.io` and `www.seaguardfirewall.com` lead to `seaguardfirewall.com`.
+- `google8e184fadfc68645f.html` is Google's proof for Search Console: never delete or change it.
