@@ -116,6 +116,15 @@ p,dd{text-wrap:pretty}
 .facts dl div{padding:22px 0;border-bottom:1px solid var(--line)}
 .facts dl div:first-child{padding-top:0}.facts dl div:last-child{border:0;padding-bottom:0}
 .facts dt{font-size:20px}
+.policy h2{line-height:1.05}
+.text{max-width:44em}
+.text h3{font-size:25px;letter-spacing:-.03em;line-height:1.2;margin:44px 0 12px}
+.text p+p{margin-top:14px}
+.text .date{font-weight:600;color:var(--ink)}
+.text ul{margin:0;padding:0;list-style:none}
+.text li{padding:14px 0;border-bottom:1px solid var(--line);overflow-wrap:break-word}
+.text li:first-child{padding-top:4px}.text li:last-child{border:0;padding-bottom:0}
+.text li b{color:var(--ink)}
 
 /* 404 */
 .nf .bars{height:300px;max-width:560px;gap:18px;margin-top:40px}

@@ -7,11 +7,11 @@
 <meta property="og:site_name" content="SeaGuard Firewall">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy · SeaGuard Firewall</title>
-<meta name="claude:search" content="Privacy overview of SeaGuard Firewall: no account, no ads, no analytics, with a link to the full privacy policy.">
-<meta name="description" content="No account, no ads, no analytics: how SeaGuard Firewall and this website treat your data, with a link to the full privacy policy.">
-<meta property="og:title" content="Privacy · SeaGuard Firewall">
-<meta property="og:description" content="No account, no ads, no analytics: how SeaGuard Firewall and this website treat your data, with a link to the full privacy policy.">
+<title>Privacy Policy · SeaGuard Firewall</title>
+<meta name="claude:search" content="The full privacy policy of SeaGuard Firewall for Android: no account, no ads, no analytics, no server.">
+<meta name="description" content="No account, no ads, no analytics: the full privacy policy of SeaGuard Firewall, and what this website sees.">
+<meta property="og:title" content="Privacy Policy · SeaGuard Firewall">
+<meta property="og:description" content="No account, no ads, no analytics: the full privacy policy of SeaGuard Firewall, and what this website sees.">
 <meta property="og:image" content="https://seaguardfirewall.com/img/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="/site.css?v=4f81b9a5">
+<link rel="stylesheet" href="/site.css?v=8bc2d62d">
 </head>
 <body>
 <header class="wrap top">
@@ -33,7 +33,7 @@
 <main>
 <section class="wrap hero page">
   <h1>Your data stays on your phone.</h1>
-  <div class="sub"><p>That is our rule for every app: no account, no ads, no analytics. This page is the short version. The full policy says exactly what SeaGuard stores, and why.</p><a class="btn" href="https://sites.google.com/view/seaguardfirewall">SeaGuard privacy policy</a></div>
+  <div class="sub"><p>That is our rule for every app: no account, no ads, no analytics. First the short version; the full policy below says exactly what SeaGuard stores, and why.</p><a class="btn" href="#policy">Read the full policy</a></div>
   <div class="bars say">
     <div class="bar b1"><b>No account</b></div>
     <div class="bar b2"><b>No ads</b></div>
@@ -42,13 +42,63 @@
 </section>
 
 <section class="paper"><div class="wrap facts">
-  <h2>What that means</h2>
+  <h2>In short</h2>
   <dl>
     <div><dt>SeaGuard Firewall</dt><dd>Your rules, settings and logs are kept on your phone. We have no server, so there is nothing for us to collect, sell or share.</dd></div>
     <div><dt>Backups</dt><dd>A backup is made only when you tap it, and you choose where the file goes.</dd></div>
     <div><dt>This website</dt><dd>We set no cookies and use no analytics. The site is hosted by GitHub and its font comes from Google, so both see your IP address, as with most websites.</dd></div>
     <div><dt>Questions</dt><dd>Write to <a href="mailto:support@seaguardfirewall.com">support@seaguardfirewall.com</a>.</dd></div>
   </dl>
+</div></section>
+
+<section class="policy" id="policy"><div class="wrap facts">
+<!-- policy: written by tools/privacy_site.py of the app, do not edit here -->
+<h2>Privacy policy</h2>
+<div class="text">
+<p class="date">SeaGuard Firewall Privacy Policy. Last updated: December 31, 2026</p>
+<h3>Summary</h3>
+<p>SeaGuard Firewall is developed by Biswal Labs. SeaGuard Firewall is a local firewall for Android. It runs entirely on your device. We have no servers, no accounts, no analytics, no advertising and we do not collect, sell or share your personal data.</p>
+<h3>How SeaGuard Firewall uses the VPN permission</h3>
+<p>SeaGuard Firewall uses Android’s VPN service (VpnService) only to apply the per-app network rules you choose. Traffic of apps you block is dropped on your device. A blocked app can still look up the address behind a website name (DNS), because Android does this itself through your normal network; the app cannot connect to that address.</p>
+<p>Traffic of other apps is not routed through SeaGuard Firewall, except while the Focus Timer (for a set time or until you turn it off), the “Block all” shortcut or a schedule that blocks all apps is active, when every app is blocked until it ends or you turn it off.</p>
+<p>While you set a speed limit (Speed Control), the traffic of the other apps, except the apps you keep at full speed, is passed through SeaGuard Firewall on your device so it can be held to the speed you chose; SeaGuard Firewall sends it on, unchanged, straight to where the app was sending it. SeaGuard Firewall does not connect to any remote VPN or proxy server and does not inspect or store the content of your traffic.</p>
+<h3>Data stored on your device</h3>
+<p>App Lock uses Android’s own fingerprint, face or screen-lock check. SeaGuard Firewall only learns whether the check passed; it never sees or stores your fingerprint, face data or screen-lock code.</p>
+<p>Your firewall rules, schedules, settings (including whether App Lock is on) and a short log of connections that SeaGuard Firewall blocked (app name, destination IP address, port, protocol and whether it was on Wi-Fi or mobile data; up to 300 entries kept for at most 7 days), your Allowlist choices and any running timers (temporary allow or block, Focus Timer), a count of blocked tries for each of the last 7 days (and, for today only, for each app), your favorite apps, a small copy of each app’s icon (so lists open quickly), your Speed Control settings and the date you first opened SeaGuard Firewall (Settings shows its month and year) are stored only on your device.</p>
+<p>The roaming guard reads the country of your SIM and of the mobile network (not your phone number or location) to tell whether you are abroad; this is not stored or sent anywhere.</p>
+<p>The Technical information page shows the state of the phone and the firewall, including its last 20 events (only a time and a short note such as “protection started” or “update failed”; no app names or addresses), and is only shared if you choose Copy or Send.</p>
+<p>If SeaGuard Firewall closes by mistake (a crash), it keeps a short note about the error on your device (the time and the place in the app’s code where it happened; no app names, addresses or other personal data).</p>
+<p>On Android 11 and newer, the next time you open SeaGuard Firewall it may show “SeaGuard stopped last time”; that note, with the app version and your phone’s model and Android version, is only shared if you choose Send report, which opens your email app so you can see everything before you send it. You can clear the log in the Logs tab, and you can reset all rules in Settings.</p>
+<p>Uninstalling SeaGuard Firewall removes all of this data. SeaGuard Firewall does not upload it anywhere.</p>
+<h3>Data usage</h3>
+<p>If you open Data Usage and allow Android’s “Usage access”, SeaGuard Firewall reads the data totals Android keeps for each app (how many bytes each app used on Wi-Fi and mobile data) to show them to you. These numbers are read on your device and are never uploaded, and SeaGuard Firewall does not store them for each app.</p>
+<p>In countries whose midnight is not at a full hour of world time (for example India), it keeps the phone’s total for the hour of each midnight on your device for 40 days, so that the numbers of a day are right. You can withdraw the permission at any time in Android settings.</p>
+<p>If you set a daily, weekly or monthly data limit, SeaGuard Firewall compares the totals with it on your device, notifies you at 80% and 100%, and, only if you chose it, blocks the apps you picked until the limit resets. It also uses the split Android keeps between data used while an app is open and while it is closed to suggest apps that use data in the background. All of this happens on your device.</p>
+<p>To check for a new version, the app asks the Google Play app on your phone; SeaGuard Firewall itself sends nothing.</p>
+<h3>Backup and export</h3>
+<p>Backup &amp; Restore and Export CSV create text or a file only when you tap them and hand it to Android’s share sheet or file picker; you choose where it goes. SeaGuard Firewall itself sends nothing.</p>
+<p>A backup contains your block rules, schedules, favorite apps, the app lists you made (for example for the roaming guard, screen-on apps and data limits), your firewall preferences, and your Smart sidebar, notification and look settings (such as theme, language and text size), and the date you first opened SeaGuard Firewall. It never contains App Lock settings, the blocked-connection log or any usage history.</p>
+<p>A CSV export contains the blocked-connection log (time, app, destination IP, port, protocol, Wi-Fi or mobile data).</p>
+<h3>Permissions</h3>
+<ul>
+<li><b>VPN (BIND_VPN_SERVICE):</b> to apply your firewall rules.</li>
+<li><b>See installed apps (QUERY_ALL_PACKAGES):</b> to list your apps so you can set a rule for each one.</li>
+<li><b>Notifications:</b> to show the firewall status, the pause button, new-app alerts, timer reminders, data-limit warnings and, only if you turn it on, a daily summary.</li>
+<li><b>Foreground service:</b> to keep the firewall running.</li>
+<li><b>Start at boot:</b> to bring protection back after a restart if it was on before, or to tell you that it stayed off. You can turn off Start On Boot in Settings.</li>
+<li><b>Network state:</b> to apply Wi-Fi and mobile-data rules.</li>
+<li><b>Usage access (PACKAGE_USAGE_STATS):</b> optional, to show per-app data use, check your data limits, suggest apps that use data in the background and, if you turn them on, fill the extra lines in the status notification.</li>
+<li><b>Display over other apps (SYSTEM_ALERT_WINDOW):</b> optional, only if you turn on the Smart sidebar, to draw SeaGuard Firewall’s own sidebar at the edge of the screen. SeaGuard Firewall does not see, read or record what other apps show.</li>
+<li><b>Fingerprint (USE_BIOMETRIC and USE_FINGERPRINT):</b> only if you turn on App Lock, to ask Android to check your fingerprint or face.</li>
+<li><b>Internet:</b> used only by the Speed Control: while a speed limit is on, SeaGuard Firewall passes the other apps’ own traffic on to where it was going. SeaGuard Firewall sends nothing of its own and uploads nothing.</li>
+<li><b>Vibrate:</b> for haptic feedback.</li>
+</ul>
+<h3>Children</h3>
+<p>SeaGuard Firewall is not directed to children under 13 and does not knowingly collect any personal information.</p>
+<h3>Changes and contact</h3>
+<p>If this policy changes, the new version will be published in the app and on the store listing. Developer: Biswal Labs. Questions: <a href="mailto:support@seaguardfirewall.com">support@seaguardfirewall.com</a></p>
+</div>
+<!-- /policy -->
 </div></section>
 </main>
 <footer class="end"><div class="wrap">
