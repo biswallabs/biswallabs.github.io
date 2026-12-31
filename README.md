@@ -1,6 +1,6 @@
 # SeaGuard Firewall website
 
-The public website of SeaGuard Firewall, a product of Biswal Labs: https://biswallabs.github.io
+The public website of SeaGuard Firewall, a product of Biswal Labs: https://seaguardfirewall.com
 
 - Main name (owner, Dec 31, 2026): SeaGuard Firewall. "A product of Biswal Labs" stands at the end of every page.
 - The home page is the SeaGuard page. `/seaguard/` only leads there (old links).
