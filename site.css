@@ -102,6 +102,12 @@ p,dd{text-wrap:pretty}
 .faq summary{font-weight:700;font-size:20px;color:var(--ink);cursor:pointer;padding:20px 0;letter-spacing:-.01em}
 .faq details p{padding-bottom:22px;max-width:38em}
 .help{margin-top:32px}
+.tg{display:flex;align-items:center;gap:14px;max-width:420px;margin-top:24px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--paper);text-decoration:none;box-shadow:0 10px 24px rgba(11,21,48,.08)}
+.tg-ic{flex:none;width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:var(--b1)}
+.tg-tx{flex:1;line-height:1.35}
+.tg-tx b{display:block;color:var(--ink);font-size:18px}
+.tg-tx span{color:var(--text);font-size:15px}
+.tg-go{color:var(--link);font-size:24px;font-weight:700}
 
 /* About, Support, Privacy */
 .top nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
